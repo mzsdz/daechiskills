@@ -72,11 +72,11 @@
     },
     {
       "source": "/locker",
-      "destination": "/index.html"
+      "destination": "/api/app-shell?view=locker"
     },
     {
       "source": "/n/:slug",
-      "destination": "/index.html"
+      "destination": "/api/app-shell?view=note&slug=:slug"
     },
     {
       "source": "/concept-reasons",
@@ -205,5 +205,10 @@
       "destination": "/concept-reasons",
       "permanent": false
     }
-  ]
+  ],
+  "functions": {
+    "api/app-shell.mjs": {
+      "includeFiles": "public/{index.html,skills-quartic-kice-240621.html,skills-complex-rotation.html,optimized-kice-2024-09-10.html,optimized-education-2025-06-g2-29.html}"
+    }
+  }
 }

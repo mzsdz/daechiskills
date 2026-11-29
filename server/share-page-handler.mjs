@@ -1,4 +1,4 @@
-const site='https://daechiskills.vercel.app';
+const site='https://daechiskills.com';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export function shareMetaTitle(nickname,title){return `[${String(nickname||'익명').slice(0,25)} 손풀이] ${String(title||'손풀이').slice(0,160)}`;}
 export function createSharePageHandler({shell,fetcher=fetch,backendUrl='https://vxaysykigrocaymtlunz.supabase.co'}={}){
