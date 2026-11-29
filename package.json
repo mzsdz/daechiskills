@@ -1,1 +1,30 @@
-{"private":true,"type":"module","engines":{"node":"24.x"},"dependencies":{"pdf-lib":"1.17.1"}}
+{
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "dev": "vite --config app/vite.config.ts",
+    "build": "vite build --config app/vite.config.ts",
+    "test": "vitest run --config app/vite.config.ts",
+    "typecheck": "tsc -p app/tsconfig.json"
+  },
+  "dependencies": {
+    "@fontsource/jua": "^5.3.0",
+    "@supabase/supabase-js": "^2.119.2",
+    "pdf-lib": "1.17.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router": "^8.5.3"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.4",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
+  }
+}
